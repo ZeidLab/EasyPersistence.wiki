@@ -432,7 +432,7 @@ Domain events record things that **already happened** in the domain (e.g., `Orde
 > - **MediatR (section 6.2):** events implement **`IApplicationEvent : IDomainEvent, INotification`** so they can be published via **MediatR**. MediatR locates handlers via reflection.
 > - Register **only the interceptor you use**. You can register both if you intentionally publish to both paths.
 
-#### Registering domain event interceptors (before 6.1)
+#### Registering domain event interceptors
 
 You can register one or both interceptors depending on which path you use.
 
